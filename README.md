@@ -26,7 +26,6 @@
 - **[STEMLAB](https://github.com/snehajhaveri01/STEMLAB)** — A cross-platform learning/product platform built with Flutter, Dart, Firebase, and cloud functions.
 - **[Premiere Agent](https://github.com/snehajhaveri01/premiere-agent)** — An AI-assisted browser video-editing workflow built with Python, FastAPI, React, and job-based background processing.
 
-> Pin these two repositories when they have public-safe descriptions and READMEs. Both are currently private.
 
 ## Tech stack
 
